@@ -18,6 +18,6 @@ public class CustomerTools {
 		return shopData.findCustomer(customerId)
 				.map(customer -> "Customer %s: %s, %s, %s".formatted(
 						customer.id(), customer.name(), customer.email(), customer.vip() ? "VIP" : "regular customer")
-				).orElse("No customer found" + customerId);
+				).orElse("No customer found " + customerId);
 	}
 }
